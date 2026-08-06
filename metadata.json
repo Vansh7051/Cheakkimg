@@ -1,0 +1,6 @@
+{
+  "name": "VELOCIT",
+  "description": "ChatGPT-like AI assistant that parses human input, guards against hacking requests, generates structured C++ code for hardware/microcontrollers, displays wiring diagrams, lists required components, and includes voice input and firmware flashing studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
